@@ -1,0 +1,66 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:Learn.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:viewModels="clr-namespace:Learn.ViewModels"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        xmlns:edit="clr-namespace:AvaloniaEdit;assembly=AvaloniaEdit"
+        x:Class="Learn.Views.MainWindow"
+        x:DataType="viewModels:MainWindowViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="Learn">
+
+    <Grid ColumnDefinitions="3*,4*,1*" RowDefinitions="Auto,*">
+        <!-- toolbar -->
+        <StackPanel Grid.ColumnSpan="3" Orientation="Horizontal" Margin="6">
+            <Button Content="New" Command="{Binding NewCommand}" Margin="4"/>
+            <Button Content="Export PDF" Command="{Binding ExportPdfCommand}" Margin="4"/>
+            <TextBlock Text="{Binding StatusMessage}" VerticalAlignment="Center" Margin="8,0"/>
+        </StackPanel>
+
+        <!-- left: Markdown editor -->
+        <Border Grid.Row="1" Grid.Column="0" Margin="6" BorderBrush="Gray" BorderThickness="1" CornerRadius="4">
+            <edit:TextEditor 
+                Name="MarkdownEditor"
+                ShowLineNumbers="True"
+                TextChanged="MarkdownEditor_TextChanged"/>
+        </Border>
+
+        <!-- center: rendered Markdown -->
+        <Border Grid.Row="1" Grid.Column="1" Margin="6" BorderBrush="Gray" BorderThickness="1" CornerRadius="4">
+            <!-- if using Avalonia.Controls.Markdown -->
+            <ScrollViewer>
+                <Markdown Text="{Binding MarkdownText}" />
+            </ScrollViewer>
+        </Border>
+
+        <!-- right: fields -->
+        <StackPanel Grid.Row="1" Grid.Column="2" Margin="6" Spacing="8">
+            <TextBlock Text="Insert Fields" FontWeight="Bold"/>
+            <StackPanel>
+                <TextBlock Text="Vuln Title"/>
+                <TextBox Text="{Binding VulnTitle, Mode=TwoWay}"/>
+                <Button Content="Insert Title" Command="{Binding InsertTitleCommand}" Margin="0,4"/>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBlock Text="CVSS Score"/>
+                <TextBox Text="{Binding Cvss, Mode=TwoWay}"/>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBlock Text="Impact"/>
+                <TextBox Text="{Binding Impact, Mode=TwoWay}" AcceptsReturn="True" Height="80"/>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBlock Text="Remediation"/>
+                <TextBox Text="{Binding Remediation, Mode=TwoWay}" AcceptsReturn="True" Height="80"/>
+            </StackPanel>
+
+            <Button Content="Insert Vulnerability Template" Command="{Binding InsertVulnTemplateCommand}" Margin="0,8"/>
+        </StackPanel>
+    </Grid>
+    
+</Window>

@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+        <AvaloniaUILicenseKey>avln_on_key:v1:8c4c8ae7870b4615aff803272967d19d</AvaloniaUILicenseKey>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Folder Include="Models\" />
+        <AvaloniaResource Include="Assets\**" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Avalonia" Version="11.3.8" />
+      <PackageReference Include="Avalonia.Controls.Markdown" Version="11.3.0" />
+      <PackageReference Include="Avalonia.Desktop" Version="11.3.8" />
+      <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.8" />
+      <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.8" />
+      <PackageReference Include="AvaloniaEdit" Version="0.10.12" />
+      <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+      <PackageReference Include="PuppeteerSharp" Version="20.2.4" />
+      <PackageReference Include="Markdig.Signed" Version="0.41.1" />
+    </ItemGroup>
+</Project>

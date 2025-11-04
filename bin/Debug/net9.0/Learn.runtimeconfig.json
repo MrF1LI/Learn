@@ -1,0 +1,15 @@
+{
+  "runtimeOptions": {
+    "tfm": "net9.0",
+    "framework": {
+      "name": "Microsoft.NETCore.App",
+      "version": "9.0.0"
+    },
+    "configProperties": {
+      "MVVMTOOLKIT_ENABLE_INOTIFYPROPERTYCHANGING_SUPPORT": true,
+      "System.Runtime.InteropServices.BuiltInComInterop.IsSupported": true,
+      "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false,
+      "AvaloniaUI.Licensing.RuntimeKey_0": "AQAAAMMAAAAfiwgAAAAAAAADbY6xCsJAEEQvaCUEO4Oigh+QFKII6UTBQsRGtN7cLbJ43oXNxZDKX/CTTURtkoVhYd7uMJ4QYtwXn+kuF6v58fka1KoNr1IHTNmr9gQeoK0hCEFK1MjgMNSUMDBhFqy/NNpY49jqLDqgIhg2/QsmZ8Ji1PIBfFO2MNMmOjHiFhzsmJSfslW5dLFjAh38e6XAVbFQWpNZjS35eywTC6xmTXQmdjno34WfZ3DFmHPj6I5v0AnL3SQBAAAAAQAAgPZmCbcajLNHgTPc3FUzemweh2xyaoODqpn823TMBRIJWobi+5FGl4J+NUiSTLP/fl+iAl4lzLxvtjucvms8S7j4KA4XQG5Db1y/Yum07H88BcmEgAQYvedLpRfuzYzrboX8yDjMzu131R91jclvww62dbkiYfLwsS/TN+bwZwdhb52GrJhDwFf5jPVoOUJNrKL/NPwcnfgjUcML/bc4vVmebidhz+6VzgixO2HgbSKdsFL3//9fZTT+/IZ9sCvNb/g99PCurG8OwRv0ostWV1fmmFDrpnuAF7bds+WAHHyl+FZMuhJdv62gOVYyQgYx/Vt70xMgURe1soSNeroLyw=="
+    }
+  }
+}
